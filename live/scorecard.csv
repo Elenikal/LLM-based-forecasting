@@ -1,1 +1,3 @@
 variable,label,last_obs_quarter,last_obs_value,h,target_quarter,AR,AR_LLM,AR_LLM_lo68,AR_LLM_hi68,AR_LLM_lo90,AR_LLM_hi90,issued_utc,sha256,actual,err_AR,err_AR_LLM,LLM_closer,tie,in_68,in_90,direction_right
+GDPC1_gr,"Real GDP growth (q/q saar, %)",2026Q2,2.196,1,2026Q3,2.446,2.899,0.944,4.853,-0.334,6.131,2026-10-14T13:37:07+00:00,2abbcdabdb2d595dd1450bfc8158879de40ad61e89f054bd4e36838cd35e9bf3,3.3140912229271957,-0.8680912229271955,-0.4150912229271957,True,False,True,True,True
+PCEPILFE_yoy,"Core PCE inflation (y/y, %)",2026Q2,3.041,1,2026Q3,2.787,3.02,2.719,3.32,2.522,3.517,2026-10-14T13:37:07+00:00,2abbcdabdb2d595dd1450bfc8158879de40ad61e89f054bd4e36838cd35e9bf3,3.1211596029620203,-0.3341596029620204,-0.10115960296202031,True,False,True,True,False

@@ -1,0 +1,4 @@
+variable,target_quarter,source,value,as_of,definition_note,url,issued,AR,AR_LLM,actual,err_bench,AR_LLM_closer,tie
+GDPC1_gr,2026Q3,Atlanta Fed GDPNow,3.6,2026-10-08,"q/q saar %, nowcast uses Q3 monthly data",https://www.atlantafed.org/cqer/research/gdpnow,2026-10-14,2.446,2.899,3.3140912229271957,0.2859087770728044,False,False
+GDPC1_gr,2026Q3,SPF median (Q3 2026 survey),2.5,2026-08-14,q/q saar %,https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q3-2026,2026-10-14,2.446,2.899,3.3140912229271957,-0.8140912229271957,True,False
+PCEPILFE_yoy,2026Q3,Cleveland Fed inflation nowcast,3.02,2026-10-13,"Sept 2026 y/y %, same definition as the model",https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting,2026-10-14,2.787,3.02,3.1211596029620203,-0.10115960296202031,False,True

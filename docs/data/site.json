@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-10-14T14:11:08+00:00",
+ "built_utc": "2026-10-29T19:56:35+00:00",
  "repo": "https://github.com/Elenikal/LLM-based-forecasting",
  "headline": [
   "CPIAUCSL_yoy",
@@ -2417,7 +2417,56 @@
    ]
   }
  ],
- "scorecard": [],
+ "scorecard": [
+  {
+   "variable": "GDPC1_gr",
+   "label": "Real GDP growth (q/q saar, %)",
+   "last_obs_quarter": "2026Q2",
+   "last_obs_value": 2.196,
+   "h": 1,
+   "target_quarter": "2026Q3",
+   "AR": 2.446,
+   "AR_LLM": 2.899,
+   "AR_LLM_lo68": 0.944,
+   "AR_LLM_hi68": 4.853,
+   "AR_LLM_lo90": -0.334,
+   "AR_LLM_hi90": 6.131,
+   "issued_utc": "2026-10-14T13:37:07+00:00",
+   "sha256": "2abbcdabdb2d595dd1450bfc8158879de40ad61e89f054bd4e36838cd35e9bf3",
+   "actual": 3.3140912229,
+   "err_AR": -0.8680912229,
+   "err_AR_LLM": -0.4150912229,
+   "LLM_closer": true,
+   "tie": false,
+   "in_68": true,
+   "in_90": true,
+   "direction_right": true
+  },
+  {
+   "variable": "PCEPILFE_yoy",
+   "label": "Core PCE inflation (y/y, %)",
+   "last_obs_quarter": "2026Q2",
+   "last_obs_value": 3.041,
+   "h": 1,
+   "target_quarter": "2026Q3",
+   "AR": 2.787,
+   "AR_LLM": 3.02,
+   "AR_LLM_lo68": 2.719,
+   "AR_LLM_hi68": 3.32,
+   "AR_LLM_lo90": 2.522,
+   "AR_LLM_hi90": 3.517,
+   "issued_utc": "2026-10-14T13:37:07+00:00",
+   "sha256": "2abbcdabdb2d595dd1450bfc8158879de40ad61e89f054bd4e36838cd35e9bf3",
+   "actual": 3.121159603,
+   "err_AR": -0.334159603,
+   "err_AR_LLM": -0.101159603,
+   "LLM_closer": true,
+   "tie": false,
+   "in_68": true,
+   "in_90": true,
+   "direction_right": false
+  }
+ ],
  "history": {
   "quarters": [
    "2024Q1",
@@ -2443,7 +2492,7 @@
    0.208,
    2.461,
    2.196,
-   null
+   3.314
   ],
   "CPIAUCSL_yoy": [
    3.487,
@@ -2469,7 +2518,7 @@
    2.872,
    3.105,
    3.041,
-   null
+   3.121
   ],
   "UNRATE": [
    3.9,
