@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-10-29T19:56:35+00:00",
+ "built_utc": "2026-11-25T23:24:18+00:00",
  "repo": "https://github.com/Elenikal/LLM-based-forecasting",
  "headline": [
   "CPIAUCSL_yoy",
@@ -2492,7 +2492,7 @@
    0.208,
    2.461,
    2.196,
-   3.314
+   4.193
   ],
   "CPIAUCSL_yoy": [
    3.487,
@@ -2518,7 +2518,7 @@
    2.872,
    3.105,
    3.041,
-   3.121
+   3.142
   ],
   "UNRATE": [
    3.9,
